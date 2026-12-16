@@ -6,8 +6,9 @@
 	<modVersion>1.1.4</modVersion>
 	<supportedVersions>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
-	<description><![CDATA[Bug fixes and optional tweaks for the Biotech DLC in RimWorld 1.6. The four options marked as bug fixes start enabled. All other options start disabled and can be enabled individually in the mod settings.
+	<description><![CDATA[Bug fixes and optional tweaks for the Biotech DLC in RimWorld 1.6 and 1.7. The four options marked as bug fixes start enabled. All other options start disabled and can be enabled individually in the mod settings.
 
 <size=18px><color=#5aa9d6>Children</color></size>
   &#8226; The Child Labor: Encouraged precept requires children to be scheduled for at least 4 consecutive hours of work instead of requiring no scheduled recreation, since children don't recreate anyway.
@@ -31,7 +32,7 @@
   &#8226; Bug fix: Children of a custom xenotype and another custom xenotype or baseliner are labeled as baseliner.
 
 <size=18px><color=#5aa9d6>Mechanoids</color></size>
-  &#8226; Colony mechanoids are shown in the colonist bar. Instead of mood, charge level is shown.
+  &#8226; Colony mechanoids are shown in the colonist bar with charge level in place of mood. The Colored Mood Bar integration is available on RimWorld 1.6.
   &#8226; Mechs can be ordered to move outside the mechanitor's command range, since zones could be used to accomplish this anyway.
   &#8226; New friendly mechs start with auto-repair enabled when this tweak is on.
   &#8226; Friendly mechs can be controlled even when their mechanitor is on a caravan, since the mechanitor doesn't have to be on the same map anyway.
@@ -49,6 +50,7 @@ ________________________________________________
 
 <size=18px><color=#5aa9d6>Updates</color></size>
 
+12/16/2026: Add a native RimWorld 1.7 build.
 12/16/2026: Make optional tweaks opt-in, declare Biotech as a required DLC, and fix a crash when recalculating conflicting gene-granted traits.
 07/06/2026: Fix startup error when Achtung! is enabled
 04/28/2026: Fix bug with growth dialog UI not showing proper passion skill name color when conflicting with a poor aptitude gene

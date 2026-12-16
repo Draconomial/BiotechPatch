@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>BiotechPatch</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>../Assemblies/</OutputPath>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Both builds share gameplay code. The Colored Mood Bar patch targets its 1.6 assembly and IL. -->
+    <Compile Include="../../1.6/Source/**/*.cs"
+             Exclude="../../1.6/Source/obj/**;../../1.6/Source/bin/**;../../1.6/Source/MechsInColonistBar/CompatibilityPatch_ColoredMoodBar.cs" />
+    <Reference Include="Assembly-CSharp" HintPath="$(RimWorldManagedDir)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityStubs" HintPath="$(RimWorldManagedDir)/UnityStubs.dll" Private="false" />
+    <Reference Include="Waylith.UnityCompat" HintPath="$(RimWorldManagedDir)/Waylith.UnityCompat.dll" Private="false" />
+    <Reference Include="Waylith" HintPath="$(RimWorldManagedDir)/Waylith.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(HarmonyAssembly)" Private="false" />
+  </ItemGroup>
+</Project>

@@ -1,4 +1,4 @@
-﻿using BiotechPatch.DeathrestAutoWake;
+using BiotechPatch.DeathrestAutoWake;
 using BiotechPatch.MechAutoRepair;
 using BiotechPatch.MechsOutsideRadius;
 using HarmonyLib;
@@ -19,7 +19,7 @@ namespace BiotechPatch
         public BiotechPatchMod(ModContentPack content) : base(content)
         {
             var harmony = new Harmony(PACKAGE_ID);
-            harmony.PatchAll();
+            harmony.PatchAll(typeof(BiotechPatchMod).Assembly);
             if (AccessTools.TypeByName("AchtungMod.Colonist") != null)
             {
                 harmony.Patch(AccessTools.TypeByName("AchtungMod.Colonist").Method("UpdateOrderPos", new[] { typeof(Vector3), typeof(Predicate<IntVec3>) }), null, null, typeof(CompatibilityPatch_AchtungMod_Colonist).Method(nameof(CompatibilityPatch_AchtungMod_Colonist.Transpiler)));
