@@ -1,4 +1,5 @@
-﻿using HarmonyLib;
+using BiotechPatch.ResurrectedMechsRememberGroup;
+using HarmonyLib;
 using Verse.Profile;
 
 namespace BiotechPatch.ChildrenGoByFirstName
@@ -10,6 +11,8 @@ namespace BiotechPatch.ChildrenGoByFirstName
         public static void Postfix()
         {
             NameUtility.ClearCache();
+            DeadMechUtility.Clear();
+            Patch_Pawn.ClearWorkingLists();
         }
     }
 }

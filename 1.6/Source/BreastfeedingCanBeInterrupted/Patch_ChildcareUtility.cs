@@ -1,4 +1,4 @@
-﻿using HarmonyLib;
+using HarmonyLib;
 using RimWorld;
 using Verse;
 using Verse.AI;
@@ -25,7 +25,9 @@ namespace BiotechPatch.BreastfeedingCanBeInterrupted
     {
         public static void Postfix(Pawn baby, ref bool __result, ref ChildcareUtility.BreastfeedFailReason? reason)
         {
-            if (BiotechPatchSettings.BreastfeedingCanBeInterrupted && baby.CarriedBy != null)
+            // Allow a valid carried baby to finish feeding past the normal start threshold.
+            if (BiotechPatchSettings.BreastfeedingCanBeInterrupted && baby?.CarriedBy != null
+                && reason == ChildcareUtility.BreastfeedFailReason.BabyTooFull)
             {
                 __result = true;
                 reason = null;
@@ -42,7 +44,8 @@ namespace BiotechPatch.BreastfeedingCanBeInterrupted
             if (BiotechPatchSettings.BreastfeedingCanBeInterrupted)
             {
                 Pawn baby = mom.carryTracker.CarriedThing as Pawn;
-                if (baby != null && baby.mindState.AutofeedSetting(mom) == AutofeedMode.Urgent)
+                if (baby != null && ChildcareUtility.CanSuckleNow(baby, out _)
+                    && baby.mindState.AutofeedSetting(mom) == AutofeedMode.Urgent)
                 {
                     __result = baby;
                     food = mom;
