@@ -1,5 +1,4 @@
-﻿using RimWorld;
-using System.Linq;
+using RimWorld;
 using Verse;
 
 namespace BiotechPatch.ChildLaborEncouraged
@@ -8,41 +7,42 @@ namespace BiotechPatch.ChildLaborEncouraged
     {
         protected override ThoughtState ShouldHaveThought(Pawn p)
         {
-            if (!ModsConfig.IdeologyActive || !ModsConfig.BiotechActive)
+            Map map = p.MapHeld;
+            if (!ModsConfig.IdeologyActive || !ModsConfig.BiotechActive || map == null)
             {
                 return ThoughtState.Inactive;
             }
-            foreach (Pawn pawn in p.MapHeld.mapPawns.SpawnedPawnsInFaction(Faction.OfPlayer))
+
+            foreach (Pawn pawn in map.mapPawns.SpawnedPawnsInFaction(Faction.OfPlayer))
             {
-                if (pawn.RaceProps.Humanlike && pawn.DevelopmentalStage.Child() && pawn.timetable != null)
+                if (pawn.RaceProps.Humanlike && pawn.DevelopmentalStage.Child() && pawn.timetable != null
+                    && !HasConsecutiveWorkHours(pawn.timetable))
                 {
-                    int consecutive = 0;
-                    bool satisfied = false;
-                    foreach (TimeAssignmentDef assignment in pawn.timetable.times)
-                    {
-                        if (assignment == TimeAssignmentDefOf.Work) { consecutive++; }
-                        else { consecutive = 0; }
-                        if (consecutive >= 4) { satisfied = true; }
-                    }
-                    if (!satisfied && pawn.timetable.times[23] == TimeAssignmentDefOf.Work)
-                    {
-                        int consecutiveAtEnd = 1;
-                        foreach (TimeAssignmentDef assignment in pawn.timetable.times.Reverse<TimeAssignmentDef>().Skip(1))
-                        {
-                            if (assignment == TimeAssignmentDefOf.Work) { consecutiveAtEnd++; }
-                            else { break; }
-                        }
-                        int consecutiveAtBeginning = 0;
-                        foreach (TimeAssignmentDef assignment in pawn.timetable.times)
-                        {
-                            if (assignment == TimeAssignmentDefOf.Work) { consecutiveAtBeginning++; }
-                            else { break; }
-                        }
-                        if (consecutiveAtBeginning + consecutiveAtEnd >= 4) { satisfied = true; }
-                    }
-                    return !satisfied;
+                    return true;
                 }
             }
+
+            return false;
+        }
+
+        private static bool HasConsecutiveWorkHours(Pawn_TimetableTracker timetable)
+        {
+            const int hoursPerDay = 24;
+            const int requiredWorkHours = 4;
+            int consecutive = 0;
+
+            // Read the first three hours again to include work blocks that cross midnight.
+            for (int hour = 0; hour < hoursPerDay + requiredWorkHours - 1; hour++)
+            {
+                consecutive = timetable.times[hour % hoursPerDay] == TimeAssignmentDefOf.Work
+                    ? consecutive + 1
+                    : 0;
+                if (consecutive == requiredWorkHours)
+                {
+                    return true;
+                }
+            }
+
             return false;
         }
     }

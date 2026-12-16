@@ -1,11 +1,14 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using Verse;
 
 namespace BiotechPatch.ChildrenGoByFirstName
 {
     public static class NameUtility
     {
-        public static Dictionary<NameTriple, Pawn> names = new Dictionary<NameTriple, Pawn>();
+        // Different pawns can have identical names, including their nicknames.
+        private static readonly Dictionary<NameTriple, Pawn> names =
+            new Dictionary<NameTriple, Pawn>(new NameReferenceComparer());
 
         public static Pawn GetPawn(this NameTriple nameTriple)
         {
@@ -13,21 +16,30 @@ namespace BiotechPatch.ChildrenGoByFirstName
             {
                 return null;
             }
-            if (!names.ContainsKey(nameTriple))
+            if (names.TryGetValue(nameTriple, out Pawn pawn))
             {
-                GameComponent_ChildrenGoByFirstName comp = Current.Game.GetComponent<GameComponent_ChildrenGoByFirstName>();
-                if (comp != null)
-                {
-                    comp.SchedulePawnSearch(nameTriple);
-                }
-                return null;
+                return pawn;
             }
-            return names[nameTriple];
+
+            Current.Game.GetComponent<GameComponent_ChildrenGoByFirstName>()?.SchedulePawnSearch(nameTriple);
+            return null;
+        }
+
+        internal static void CachePawn(NameTriple name, Pawn pawn)
+        {
+            names[name] = pawn;
         }
 
         public static void ClearCache()
         {
             names.Clear();
+        }
+
+        private sealed class NameReferenceComparer : IEqualityComparer<NameTriple>
+        {
+            public bool Equals(NameTriple x, NameTriple y) => ReferenceEquals(x, y);
+
+            public int GetHashCode(NameTriple name) => RuntimeHelpers.GetHashCode(name);
         }
     }
 }

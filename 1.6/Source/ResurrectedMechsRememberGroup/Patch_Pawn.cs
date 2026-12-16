@@ -1,4 +1,4 @@
-﻿using HarmonyLib;
+using HarmonyLib;
 using RimWorld;
 using System;
 using System.Collections.Generic;
@@ -12,6 +12,8 @@ namespace BiotechPatch.ResurrectedMechsRememberGroup
     public static class Patch_Pawn
     {
         private static Dictionary<Pawn, Tuple<List<Pawn>, List<int>>> workingLists = new Dictionary<Pawn, Tuple<List<Pawn>, List<int>>>();
+
+        internal static void ClearWorkingLists() => workingLists.Clear();
 
         public static void Postfix(Pawn __instance)
         {

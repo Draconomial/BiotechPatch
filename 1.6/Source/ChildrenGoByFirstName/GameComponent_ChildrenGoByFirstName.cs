@@ -1,4 +1,4 @@
-﻿using RimWorld;
+using RimWorld;
 using System.Collections.Generic;
 using System.Linq;
 using Verse;
@@ -15,7 +15,7 @@ namespace BiotechPatch.ChildrenGoByFirstName
 
         public void SchedulePawnSearch(NameTriple nameTriple)
         {
-            if (!namesToSearch.Contains(nameTriple))
+            if (!namesToSearch.Any(queuedName => ReferenceEquals(queuedName, nameTriple)))
             {
                 namesToSearch.Enqueue(nameTriple);
             }
@@ -25,10 +25,10 @@ namespace BiotechPatch.ChildrenGoByFirstName
         {
             if (namesToSearch.TryDequeue(out NameTriple nameToSearch))
             {
-                Pawn pawn = PawnsFinder.All_AliveOrDead.FirstOrDefault(p => p.Name is NameTriple name && name.First == nameToSearch.First && name.Last == nameToSearch.Last);
+                Pawn pawn = PawnsFinder.All_AliveOrDead.FirstOrDefault(p => ReferenceEquals(p.Name, nameToSearch));
                 if (pawn != null || Scribe.mode == LoadSaveMode.Inactive)
                 {
-                    NameUtility.names[nameToSearch] = pawn;
+                    NameUtility.CachePawn(nameToSearch, pawn);
                 }
             }
         }

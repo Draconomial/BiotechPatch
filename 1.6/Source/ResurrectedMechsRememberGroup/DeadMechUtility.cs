@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using Verse;
 
 namespace BiotechPatch.ResurrectedMechsRememberGroup
@@ -6,6 +6,8 @@ namespace BiotechPatch.ResurrectedMechsRememberGroup
     public static class DeadMechUtility
     {
         private static Dictionary<Pawn, Dictionary<Pawn, int>> lastControlGroup = new Dictionary<Pawn, Dictionary<Pawn, int>>();
+
+        internal static void Clear() => lastControlGroup.Clear();
 
         public static Dictionary<Pawn, int> GetLastControlGroups(this Pawn mech)
         {
