@@ -3,7 +3,7 @@
 	<name>Biotech Patch Continued</name>
 	<author>1trickPwnyta, RealLifeHobgoblin</author>
 	<packageId>biotechpatch.1trickPwnyta</packageId>
-	<modVersion>1.1.4</modVersion>
+	<modVersion>1.1.5</modVersion>
 	<supportedVersions>
 		<li>1.6</li>
 		<li>1.7</li>
@@ -50,8 +50,16 @@ ________________________________________________
 
 <size=18px><color=#5aa9d6>Updates</color></size>
 
-12/16/2026: Add a native RimWorld 1.7 build.
-12/16/2026: Make optional tweaks opt-in, declare Biotech as a required DLC, and fix a crash when recalculating conflicting gene-granted traits.
+<b>1.1.5</b>
+  &#8226; Added a native build for RimWorld 1.7 and retained RimWorld 1.6 support.
+  &#8226; Made optional tweaks opt-in. The four options marked as bug fixes remain enabled by default.
+  &#8226; Declared the Biotech DLC as a required dependency.
+  &#8226; Fixed a crash caused by repeatedly recalculating conflicting gene-granted traits.
+  &#8226; Shared XML patches and translations across both versions. The Colored Mood Bar integration remains available on 1.6.
+
+<b>1.1.4</b>
+  &#8226; Fixed child labor scheduling, duplicate pawn names, stale mech references, carried-pawn breastfeeding checks, and hemogen surgery alerts.
+  &#8226; Dropped RimWorld 1.5 support.
 07/06/2026: Fix startup error when Achtung! is enabled
 04/28/2026: Fix bug with growth dialog UI not showing proper passion skill name color when conflicting with a poor aptitude gene
 04/22/2026: Add more error checking
