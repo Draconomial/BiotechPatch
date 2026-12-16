@@ -7,7 +7,7 @@
 	<supportedVersions>
 		<li>1.6</li>
 	</supportedVersions>
-	<description><![CDATA[This mod makes a handful of small tweaks to the Biotech DLC that are intended to make the game a bit more enjoyable without changing the gameplay too much. Each tweak can be toggled on or off in the mod settings.
+	<description><![CDATA[This mod makes a handful of small tweaks to the Biotech DLC that are intended to make the game a bit more enjoyable without changing the gameplay too much. Bug fixes are enabled by default. Other tweaks can be enabled individually in the mod settings.
 
 <size=18px><color=#5aa9d6>Children</color></size>
   &#8226; The Child Labor: Encouraged precept requires children to be scheduled for at least 4 consecutive hours of work instead of requiring no scheduled recreation, since children don't recreate anyway.
@@ -72,6 +72,11 @@ ________________________________________________
 			<displayName>Harmony</displayName>
 			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
 			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+		<li>
+			<packageId>Ludeon.RimWorld.Biotech</packageId>
+			<displayName>RimWorld - Biotech</displayName>
+			<downloadUrl>https://store.steampowered.com/app/1826140/RimWorld__Biotech/</downloadUrl>
 		</li>
 	</modDependencies>
 </ModMetaData>

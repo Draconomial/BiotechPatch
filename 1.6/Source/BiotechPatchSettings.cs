@@ -1,4 +1,4 @@
-﻿using RimWorld;
+using RimWorld;
 using UnityEngine;
 using Verse;
 
@@ -6,34 +6,34 @@ namespace BiotechPatch
 {
     public class BiotechPatchSettings : ModSettings
     {
-        public static bool DeathrestAutoWake = true;
-        public static bool MechsInColonistBar = true;
-        public static bool MechsOutsideRadius = true;
-        public static bool HemogenExtractionSpam = true;
-        public static bool DeathrestWakeupMessage = true;
-        public static bool MechAutoRepair = true;
-        public static bool ChildLaborEncouraged = true;
-        public static bool AllowForbiddenXenogermImplantation = true;
-        public static bool DrugDeficiencyAlert = true;
-        public static bool LoadGrowthVats = true;
-        public static bool AutoChildNicknamesDisabled = true;
-        public static bool ChildrenGoByFirstName = true;
-        public static bool XenogermCreationForced = true;
+        public static bool DeathrestAutoWake = false;
+        public static bool MechsInColonistBar = false;
+        public static bool MechsOutsideRadius = false;
+        public static bool HemogenExtractionSpam = false;
+        public static bool DeathrestWakeupMessage = false;
+        public static bool MechAutoRepair = false;
+        public static bool ChildLaborEncouraged = false;
+        public static bool AllowForbiddenXenogermImplantation = false;
+        public static bool DrugDeficiencyAlert = false;
+        public static bool LoadGrowthVats = false;
+        public static bool AutoChildNicknamesDisabled = false;
+        public static bool ChildrenGoByFirstName = false;
+        public static bool XenogermCreationForced = false;
         public static bool GeneTraitsDontCancelIdentical = true;
-        public static bool GrowthMomentChoiceColors = true;
+        public static bool GrowthMomentChoiceColors = false;
         public static bool GrowthMomentTraitSuppression = true;
         public static bool CustomHybridXenotypes = true;
-        public static bool BreastfeedingCanBeInterrupted = true;
-        public static bool MoveBabyToSaferTempLater = true;
-        public static bool MechsControlledByCaravan = true;
-        public static bool MechsCanSleepOnConduits = true;
-        public static bool WastepackDeteriorationMuted = true;
-        public static bool ResurrectedMechsRememberGroup = true;
-        public static bool MechEnergyDepletedAlert = true;
+        public static bool BreastfeedingCanBeInterrupted = false;
+        public static bool MoveBabyToSaferTempLater = false;
+        public static bool MechsControlledByCaravan = false;
+        public static bool MechsCanSleepOnConduits = false;
+        public static bool WastepackDeteriorationMuted = false;
+        public static bool ResurrectedMechsRememberGroup = false;
+        public static bool MechEnergyDepletedAlert = false;
         public static bool MechTaskPrioritization = true;
-        public static bool WebbedPhalangesCanBeWet = true;
-        public static bool HemogenFarmAnyone = true;
-        public static bool KillThirstSatisfiedInAnyMelee = true;
+        public static bool WebbedPhalangesCanBeWet = false;
+        public static bool HemogenFarmAnyone = false;
+        public static bool KillThirstSatisfiedInAnyMelee = false;
 
         private static Vector2 scrollPosition;
         private static float y;
@@ -113,34 +113,34 @@ namespace BiotechPatch
 
         public override void ExposeData()
         {
-            Scribe_Values.Look(ref DeathrestAutoWake, "DeathrestAutoWake", true);
-            Scribe_Values.Look(ref MechsInColonistBar, "MechsInColonistBar", true);
-            Scribe_Values.Look(ref MechsOutsideRadius, "MechsOutsideRadius", true);
-            Scribe_Values.Look(ref HemogenExtractionSpam, "HemogenExtractionSpam", true);
-            Scribe_Values.Look(ref DeathrestWakeupMessage, "DeathrestWakeupMessage", true);
-            Scribe_Values.Look(ref MechAutoRepair, "MechAutoRepair", true);
-            Scribe_Values.Look(ref ChildLaborEncouraged, "ChildLaborEncouraged", true);
-            Scribe_Values.Look(ref AllowForbiddenXenogermImplantation, "AllowForbiddenXenogermImplantation", true);
-            Scribe_Values.Look(ref DrugDeficiencyAlert, "DrugDeficiencyAlert", true);
-            Scribe_Values.Look(ref LoadGrowthVats, "LoadGrowthVats", true);
-            Scribe_Values.Look(ref AutoChildNicknamesDisabled, "AutoChildNicknamesDisabled", true);
-            Scribe_Values.Look(ref ChildrenGoByFirstName, "ChildrenGoByFirstName", true);
-            Scribe_Values.Look(ref XenogermCreationForced, "XenogermCreationForced", true);
+            Scribe_Values.Look(ref DeathrestAutoWake, "DeathrestAutoWake", false);
+            Scribe_Values.Look(ref MechsInColonistBar, "MechsInColonistBar", false);
+            Scribe_Values.Look(ref MechsOutsideRadius, "MechsOutsideRadius", false);
+            Scribe_Values.Look(ref HemogenExtractionSpam, "HemogenExtractionSpam", false);
+            Scribe_Values.Look(ref DeathrestWakeupMessage, "DeathrestWakeupMessage", false);
+            Scribe_Values.Look(ref MechAutoRepair, "MechAutoRepair", false);
+            Scribe_Values.Look(ref ChildLaborEncouraged, "ChildLaborEncouraged", false);
+            Scribe_Values.Look(ref AllowForbiddenXenogermImplantation, "AllowForbiddenXenogermImplantation", false);
+            Scribe_Values.Look(ref DrugDeficiencyAlert, "DrugDeficiencyAlert", false);
+            Scribe_Values.Look(ref LoadGrowthVats, "LoadGrowthVats", false);
+            Scribe_Values.Look(ref AutoChildNicknamesDisabled, "AutoChildNicknamesDisabled", false);
+            Scribe_Values.Look(ref ChildrenGoByFirstName, "ChildrenGoByFirstName", false);
+            Scribe_Values.Look(ref XenogermCreationForced, "XenogermCreationForced", false);
             Scribe_Values.Look(ref GeneTraitsDontCancelIdentical, "GeneTraitsDontCancelIdentical", true);
-            Scribe_Values.Look(ref GrowthMomentChoiceColors, "GrowthMomentChoiceColors", true);
+            Scribe_Values.Look(ref GrowthMomentChoiceColors, "GrowthMomentChoiceColors", false);
             Scribe_Values.Look(ref GrowthMomentTraitSuppression, "GrowthMomentTraitSuppression", true);
             Scribe_Values.Look(ref CustomHybridXenotypes, "CustomHybridXenotypes", true);
-            Scribe_Values.Look(ref BreastfeedingCanBeInterrupted, "BreastfeedingCanBeInterrupted", true);
-            Scribe_Values.Look(ref MoveBabyToSaferTempLater, "MoveBabyToSaferTempLater", true);
-            Scribe_Values.Look(ref MechsControlledByCaravan, "MechsControlledByCaravan", true);
-            Scribe_Values.Look(ref MechsCanSleepOnConduits, "MechsCanSleepOnConduits", true);
-            Scribe_Values.Look(ref WastepackDeteriorationMuted, "WastepackDeteriorationMuted", true);
-            Scribe_Values.Look(ref ResurrectedMechsRememberGroup, "ResurrectedMechsRememberGroup", true);
-            Scribe_Values.Look(ref MechEnergyDepletedAlert, "MechEnergyDepletedAlert", true);
+            Scribe_Values.Look(ref BreastfeedingCanBeInterrupted, "BreastfeedingCanBeInterrupted", false);
+            Scribe_Values.Look(ref MoveBabyToSaferTempLater, "MoveBabyToSaferTempLater", false);
+            Scribe_Values.Look(ref MechsControlledByCaravan, "MechsControlledByCaravan", false);
+            Scribe_Values.Look(ref MechsCanSleepOnConduits, "MechsCanSleepOnConduits", false);
+            Scribe_Values.Look(ref WastepackDeteriorationMuted, "WastepackDeteriorationMuted", false);
+            Scribe_Values.Look(ref ResurrectedMechsRememberGroup, "ResurrectedMechsRememberGroup", false);
+            Scribe_Values.Look(ref MechEnergyDepletedAlert, "MechEnergyDepletedAlert", false);
             Scribe_Values.Look(ref MechTaskPrioritization, "MechTaskPrioritization", true);
-            Scribe_Values.Look(ref WebbedPhalangesCanBeWet, "WebbedPhalangesCanBeWet", true);
-            Scribe_Values.Look(ref HemogenFarmAnyone, "HemogenFarmAnyone", true);
-            Scribe_Values.Look(ref KillThirstSatisfiedInAnyMelee, "KillThirstSatisfiedInAnyMelee", true);
+            Scribe_Values.Look(ref WebbedPhalangesCanBeWet, "WebbedPhalangesCanBeWet", false);
+            Scribe_Values.Look(ref HemogenFarmAnyone, "HemogenFarmAnyone", false);
+            Scribe_Values.Look(ref KillThirstSatisfiedInAnyMelee, "KillThirstSatisfiedInAnyMelee", false);
         }
     }
 }
