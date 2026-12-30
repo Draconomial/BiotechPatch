@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<BiotechPatch_Children>Дети</BiotechPatch_Children>
+	<BiotechPatch_Genetics>Генетика</BiotechPatch_Genetics>
+	<BiotechPatch_Mechanoids>Механоиды</BiotechPatch_Mechanoids>
+	<BiotechPatch_Misc>Разное</BiotechPatch_Misc>
+	<BiotechPatch_WokeFromDeathrest>{PAWN_nameDef} завершает смертосон.</BiotechPatch_WokeFromDeathrest>
+	<BiotechPatch_RestartRequired>(требуется перезапуск)</BiotechPatch_RestartRequired>
+	<BiotechPatch_DeathrestAutoWake>Автоматически включать автопробуждение для пешек в смертосне</BiotechPatch_DeathrestAutoWake>
+	<BiotechPatch_MechsInColonistBar>Показывать мехов на панели колонистов</BiotechPatch_MechsInColonistBar>
+	<BiotechPatch_MechsOutsideRadius>Разрешить перемещать мехов и приказывать им вести дальний бой за пределами радиуса управления механитора</BiotechPatch_MechsOutsideRadius>
+	<BiotechPatch_HemogenExtractionSpam>Отключить сообщение при извлечении гемогена у враждебной фракции</BiotechPatch_HemogenExtractionSpam>
+	<BiotechPatch_DeathrestWakeupMessage>Показывать сообщение при автопробуждении из смертосна</BiotechPatch_DeathrestWakeupMessage>
+	<BiotechPatch_MechAutoRepair>Автоматически включать авторемонт для мехов</BiotechPatch_MechAutoRepair>
+	<BiotechPatch_ChildLaborEncouraged>Принцип «Детский труд: поощряется» требует запланированной работы</BiotechPatch_ChildLaborEncouraged>
+	<BiotechPatch_AllowForbiddenXenogermImplantation>Разрешить имплантацию запрещённых ксеносемян через вкладку здоровья</BiotechPatch_AllowForbiddenXenogermImplantation>
+	<BiotechPatch_DrugDeficiencyAlert>Показывать оповещение о нехватке наркотиков из-за генов</BiotechPatch_DrugDeficiencyAlert>
+	<BiotechPatch_LoadGrowthVats>Заменить текст «выращивание» в капсулах выращивания на «загрузка»</BiotechPatch_LoadGrowthVats>
+	<BiotechPatch_AutoChildNicknamesDisabled>Отключить автоматическое присвоение прозвищ детям в моменты роста</BiotechPatch_AutoChildNicknamesDisabled>
+	<BiotechPatch_ChildrenGoByFirstName>По умолчанию называть детей по имени</BiotechPatch_ChildrenGoByFirstName>
+	<BiotechPatch_XenogermCreationForced>Приоритетное создание ксеносемени не прерывается по прихоти исполнителя</BiotechPatch_XenogermCreationForced>
+	<BiotechPatch_GeneTraitsDontCancelIdentical>Одинаковые ксеноген и эндоген могут взаимно отменять друг друга</BiotechPatch_GeneTraitsDontCancelIdentical>
+	<BiotechPatch_GrowthMomentChoiceColors>Подсвечивать выбор черт и увлечений в моменты роста по их полезности</BiotechPatch_GrowthMomentChoiceColors>
+	<BiotechPatch_GrowthMomentTraitSuppression>Черты, выбранные в момент роста, не подавляются генами, которые должны их подавлять</BiotechPatch_GrowthMomentTraitSuppression>
+	<BiotechPatch_CustomHybridXenotypes>Дети пользовательского ксенотипа и другого пользовательского ксенотипа или обычного человека помечаются как обычные</BiotechPatch_CustomHybridXenotypes>
+	<BiotechPatch_BreastfeedingCanBeInterrupted>Кормление грудью можно прервать, если у кормящей пешки есть более важные дела</BiotechPatch_BreastfeedingCanBeInterrupted>
+	<BiotechPatch_MoveBabyToSaferTempLater>Переносить младенца в более безопасную температуру только при получении температурной травмы</BiotechPatch_MoveBabyToSaferTempLater>
+	<BiotechPatch_MechsControlledByCaravan>Механиторы в караванах могут управлять своими мехами дома (радиус управления сохраняется)</BiotechPatch_MechsControlledByCaravan>
+	<BiotechPatch_MechsCanSleepOnConduits>Разрешить мехам самозаряжаться на кабелях и других проходимых постройках (кроме стульев)</BiotechPatch_MechsCanSleepOnConduits>
+	<BiotechPatch_WastepackDeteriorationMuted>Не показывать сообщение при разрушении токсичных отходов на складах вне домашней области</BiotechPatch_WastepackDeteriorationMuted>
+	<BiotechPatch_ResurrectedMechsRememberGroup>Погибшие мехи запоминают свою группу управления после воскрешения</BiotechPatch_ResurrectedMechsRememberGroup>
+	<BiotechPatch_MechEnergyDepletedAlert>Сделать мехов без энергии заметнее (оповещение + другой значок)</BiotechPatch_MechEnergyDepletedAlert>
+	<BiotechPatch_MechTaskPrioritization>Разрешить приоритетные приказы мехам по правому клику</BiotechPatch_MechTaskPrioritization>
+	<BiotechPatch_WebbedPhalangesCanBeWet>Пешкам с геном перепончатых пальцев всё равно, что они промокли насквозь</BiotechPatch_WebbedPhalangesCanBeWet>
+	<BiotechPatch_HemogenFarmAnyone>Добавить переключатель во вкладке здоровья людей, позволяющий собирать гемоген даже с не-пленников</BiotechPatch_HemogenFarmAnyone>
+	<BiotechPatch_KillThirstSatisfiedInAnyMelee>Жажда убийства утоляется в ближнем бою независимо от используемого оружия</BiotechPatch_KillThirstSatisfiedInAnyMelee>
+	<BiotechPatch_BugFix>Исправление ошибки</BiotechPatch_BugFix>
+	<BiotechPatch_DrugDeficiencyAlertLabel>Нехватка наркотика</BiotechPatch_DrugDeficiencyAlertLabel>
+	<BiotechPatch_DrugDeficiencyAlertDesc>Некоторые поселенцы испытывают нехватку жизненно необходимых веществ:\n{0}</BiotechPatch_DrugDeficiencyAlertDesc>
+	<BiotechPatch_DrugDeficiencyComaAlertLabel>Кома от нехватки наркотика</BiotechPatch_DrugDeficiencyComaAlertLabel>
+	<BiotechPatch_DrugDeficiencyComaAlertDesc>Кто-то впал в кому из-за нехватки необходимого вещества:\n{0}\n\nЕсли они не получат нужный наркотик, они в конце концов погибнут.</BiotechPatch_DrugDeficiencyComaAlertDesc>
+	<BiotechPatch_InputIsInvalid>Пожалуйста, введите корректное значение.</BiotechPatch_InputIsInvalid>
+	<BiotechPatch_SuppressedBy>Подавлено:</BiotechPatch_SuppressedBy>
+	<BiotechPatch_AlertMechEnergyDepleted>Мех разряжен</BiotechPatch_AlertMechEnergyDepleted>
+	<BiotechPatch_AlertMechEnergyDepletedDesc>Один или несколько механоидов колонии полностью разрядились — их нужно отнести к зарядному устройству.</BiotechPatch_AlertMechEnergyDepletedDesc>
+	<BiotechPatch_HemogenFarm>Сбор гемогена: </BiotechPatch_HemogenFarm>
+	<BiotechPatch_HemogenFarmTip>Операция по извлечению пакетов гемогена будет автоматически назначаться этому колонисту всякий раз, когда это безопасно для его жизни. Операцию проведёт врач.</BiotechPatch_HemogenFarmTip>
+</LanguageData>

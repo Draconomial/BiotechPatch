@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<BiotechPatch_Children>儿童</BiotechPatch_Children>
+	<BiotechPatch_Genetics>基因</BiotechPatch_Genetics>
+	<BiotechPatch_Mechanoids>机械体</BiotechPatch_Mechanoids>
+	<BiotechPatch_Misc>杂项</BiotechPatch_Misc>
+	<BiotechPatch_WokeFromDeathrest>{PAWN_nameDef} 已完成死眠。</BiotechPatch_WokeFromDeathrest>
+	<BiotechPatch_RestartRequired>（需要重启）</BiotechPatch_RestartRequired>
+	<BiotechPatch_DeathrestAutoWake>为死眠中的角色自动启用自动唤醒</BiotechPatch_DeathrestAutoWake>
+	<BiotechPatch_MechsInColonistBar>在殖民者栏中显示机械体</BiotechPatch_MechsInColonistBar>
+	<BiotechPatch_MechsOutsideRadius>允许在机械师控制范围外移动机械体及下达远程攻击命令</BiotechPatch_MechsOutsideRadius>
+	<BiotechPatch_HemogenExtractionSpam>禁用从敌对派系提取血原时的提示消息</BiotechPatch_HemogenExtractionSpam>
+	<BiotechPatch_DeathrestWakeupMessage>死眠者自动唤醒时显示消息</BiotechPatch_DeathrestWakeupMessage>
+	<BiotechPatch_MechAutoRepair>为机械体自动启用自动修理</BiotechPatch_MechAutoRepair>
+	<BiotechPatch_ChildLaborEncouraged>“童工：鼓励”准则需要安排工作日程</BiotechPatch_ChildLaborEncouraged>
+	<BiotechPatch_AllowForbiddenXenogermImplantation>允许通过健康标签页植入被禁止的异种基因</BiotechPatch_AllowForbiddenXenogermImplantation>
+	<BiotechPatch_DrugDeficiencyAlert>显示因基因导致的药物缺乏警报</BiotechPatch_DrugDeficiencyAlert>
+	<BiotechPatch_LoadGrowthVats>将培养舱提示文本“培养”改为“装载”</BiotechPatch_LoadGrowthVats>
+	<BiotechPatch_AutoChildNicknamesDisabled>禁用儿童在成长时刻自动获得昵称</BiotechPatch_AutoChildNicknamesDisabled>
+	<BiotechPatch_ChildrenGoByFirstName>默认使用儿童的名字称呼他们</BiotechPatch_ChildrenGoByFirstName>
+	<BiotechPatch_XenogermCreationForced>优先创建异种基因时不会被工人随意中断</BiotechPatch_XenogermCreationForced>
+	<BiotechPatch_GeneTraitsDontCancelIdentical>相同的异种基因和内生基因会相互抵消</BiotechPatch_GeneTraitsDontCancelIdentical>
+	<BiotechPatch_GrowthMomentChoiceColors>根据实用性为成长时刻的特性与兴趣选项着色</BiotechPatch_GrowthMomentChoiceColors>
+	<BiotechPatch_GrowthMomentTraitSuppression>成长时刻选择的特性未按预期被对应基因抑制</BiotechPatch_GrowthMomentTraitSuppression>
+	<BiotechPatch_CustomHybridXenotypes>自定义异种人与另一自定义异种人或基线者的子女被错误标记为基线者</BiotechPatch_CustomHybridXenotypes>
+	<BiotechPatch_BreastfeedingCanBeInterrupted>如果哺乳者有更重要的事情要做，可以中断哺乳</BiotechPatch_BreastfeedingCanBeInterrupted>
+	<BiotechPatch_MoveBabyToSaferTempLater>仅在婴儿出现温度伤害时才将其移至更安全的温度环境</BiotechPatch_MoveBabyToSaferTempLater>
+	<BiotechPatch_MechsControlledByCaravan>远征队中的机械师可以控制家中的机械体（仍受指令范围限制）</BiotechPatch_MechsControlledByCaravan>
+	<BiotechPatch_MechsCanSleepOnConduits>允许机械体在电力导管和其他非座椅类可站立建筑上自充电</BiotechPatch_MechsCanSleepOnConduits>
+	<BiotechPatch_WastepackDeteriorationMuted>毒废包在居住区外的储存处变质时不显示消息</BiotechPatch_WastepackDeteriorationMuted>
+	<BiotechPatch_ResurrectedMechsRememberGroup>死亡机械体在复活后保留其控制组分配</BiotechPatch_ResurrectedMechsRememberGroup>
+	<BiotechPatch_MechEnergyDepletedAlert>让能量耗尽的机械体更加醒目（警报 + 不同图标）</BiotechPatch_MechEnergyDepletedAlert>
+	<BiotechPatch_MechTaskPrioritization>允许右键点击为机械体指定优先任务</BiotechPatch_MechTaskPrioritization>
+	<BiotechPatch_WebbedPhalangesCanBeWet>拥有蹼状指基因的角色不在意全身湿透</BiotechPatch_WebbedPhalangesCanBeWet>
+	<BiotechPatch_HemogenFarmAnyone>在人类角色的健康标签页添加开关，允许采集血原（即使不是囚犯）</BiotechPatch_HemogenFarmAnyone>
+	<BiotechPatch_KillThirstSatisfiedInAnyMelee>无论使用何种武器，近战战斗都能满足杀戮渴望</BiotechPatch_KillThirstSatisfiedInAnyMelee>
+	<BiotechPatch_BugFix>漏洞修复</BiotechPatch_BugFix>
+	<BiotechPatch_DrugDeficiencyAlertLabel>药物缺乏</BiotechPatch_DrugDeficiencyAlertLabel>
+	<BiotechPatch_DrugDeficiencyAlertDesc>有人缺乏维持生命的药物：\n{0}</BiotechPatch_DrugDeficiencyAlertDesc>
+	<BiotechPatch_DrugDeficiencyComaAlertLabel>药物缺乏昏迷</BiotechPatch_DrugDeficiencyComaAlertLabel>
+	<BiotechPatch_DrugDeficiencyComaAlertDesc>有人因药物缺乏陷入昏迷：\n{0}\n\n如果未能及时获得所需药物，他们最终将会死亡。</BiotechPatch_DrugDeficiencyComaAlertDesc>
+	<BiotechPatch_InputIsInvalid>请输入有效内容。</BiotechPatch_InputIsInvalid>
+	<BiotechPatch_SuppressedBy>被以下抑制：</BiotechPatch_SuppressedBy>
+	<BiotechPatch_AlertMechEnergyDepleted>机械体能量耗尽</BiotechPatch_AlertMechEnergyDepleted>
+	<BiotechPatch_AlertMechEnergyDepletedDesc>一个或多个殖民地机械体已完全耗尽能量，必须被搬运至充电器。</BiotechPatch_AlertMechEnergyDepletedDesc>
+	<BiotechPatch_HemogenFarm>采集血原：</BiotechPatch_HemogenFarm>
+	<BiotechPatch_HemogenFarmTip>只要不会危及该殖民者的生命，就会自动为其排定提取血原包的手术。手术将由医生执行。</BiotechPatch_HemogenFarmTip>
+</LanguageData>
